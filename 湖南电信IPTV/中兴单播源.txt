@@ -82,8 +82,8 @@ CCTV16 4K[3840*2160],http://61.150.160.70:6610/000000002000/201500000508/index.m
 郴州综合[1920*1080],http://61.150.160.70:6610/000000002000/201500000397/index.m3u8?zte_offset=30&ispcode=2&starttime=
 
 央视,#genre#
-CCTV1[1920*1080],http://61.150.160.70:6610/000000002000/201500000063/index.m3u8?zte_offset=30&ispcode=2&starttime=
-CCTV1[1920*1080],http://61.150.160.70:6610/000000002000/201500000334/index.m3u8?zte_offset=30&ispcode=2&starttime=
+CCTV-1综合[1920*1080],http://61.150.160.70:6610/000000002000/201500000063/index.m3u8?zte_offset=30&ispcode=2&starttime=
+CCTV-1综合[1920*1080],http://61.150.160.70:6610/000000002000/201500000334/index.m3u8?zte_offset=30&ispcode=2&starttime=
 CCTV2[1920*1080],http://61.150.160.70:6610/000000002000/201500000129/index.m3u8?zte_offset=30&ispcode=2&starttime=
 CCTV3[1920*1080],http://61.150.160.70:6610/000000002000/201500000124/index.m3u8?zte_offset=30&ispcode=2&starttime=
 CCTV4[1920*1080],http://61.150.160.70:6610/000000002000/201500000204/index.m3u8?zte_offset=30&ispcode=2&starttime=

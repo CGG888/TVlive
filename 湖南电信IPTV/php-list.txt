@@ -77,8 +77,8 @@ CCTV16 4K[3840*2160],http://192.168.0.1/iptv/hndx.php?id=201500000508
 郴州综合[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000397
 
 央视,#genre#
-CCTV1[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000063
-CCTV1[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000334
+CCTV-1综合[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000063
+CCTV-1综合[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000334
 CCTV2[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000129
 CCTV3[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000124
 CCTV4[1920*1080],http://192.168.0.1/iptv/hndx.php?id=201500000204

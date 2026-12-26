@@ -77,8 +77,8 @@ CCTV16 4K,http://192.168.0.1/iptv/hndx.php?id=201500000508&/PLTV/
 郴州综合,http://192.168.0.1/iptv/hndx.php?id=201500000397&/PLTV/
 
 央视,#genre#,DE=1#SC=null#HEADERS=null#JS=null#PB=playseek={start|yyyyMMddHHmmss}-{end|yyyyMMddHHmmss}#HOST=null#PBO=0#IJKAD=-1#TSO=0;
-CCTV1,http://192.168.0.1/iptv/hndx.php?id=201500000063&/PLTV/
-CCTV1,http://192.168.0.1/iptv/hndx.php?id=201500000334&/PLTV/
+CCTV-1综合,http://192.168.0.1/iptv/hndx.php?id=201500000063&/PLTV/
+CCTV-1综合,http://192.168.0.1/iptv/hndx.php?id=201500000334&/PLTV/
 CCTV2,http://192.168.0.1/iptv/hndx.php?id=201500000129&/PLTV/
 CCTV3,http://192.168.0.1/iptv/hndx.php?id=201500000124&/PLTV/
 CCTV4,http://192.168.0.1/iptv/hndx.php?id=201500000204&/PLTV/
